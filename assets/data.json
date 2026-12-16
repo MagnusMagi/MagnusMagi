@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-16 01:16 UTC",
+  "checkedAt": "2026-12-16 16:01 UTC",
   "sites": [
     {
       "name": "MagnusGeo",
@@ -7,7 +7,7 @@
       "host": "magnusgeo.magnusmagi.com",
       "ok": true,
       "code": 403,
-      "ms": 149,
+      "ms": 201,
       "history": [
         [
           "2026-11-15",
@@ -137,7 +137,7 @@
       "host": "hidenseek.magnusmagi.com",
       "ok": true,
       "code": 200,
-      "ms": 1446,
+      "ms": 1320,
       "history": [
         [
           "2026-11-15",
@@ -267,7 +267,7 @@
       "host": "cardinal.magnusmagi.com",
       "ok": true,
       "code": 200,
-      "ms": 505,
+      "ms": 150,
       "history": [
         [
           "2026-11-15",
@@ -397,7 +397,7 @@
       "host": "geo.magnusmagi.com",
       "ok": true,
       "code": 200,
-      "ms": 1091,
+      "ms": 221,
       "history": [
         [
           "2026-11-15",
@@ -527,7 +527,7 @@
       "host": "magnusmagi.com",
       "ok": true,
       "code": 403,
-      "ms": 133,
+      "ms": 227,
       "history": [
         [
           "2026-11-15",

@@ -6,8 +6,8 @@
 <circle cx="300" cy="64" r="4" fill="#0969da" fill-opacity=".25"/><circle cx="262" cy="140" r="4" fill="#0969da" fill-opacity=".25"/><circle cx="404" cy="52" r="4" fill="#0969da" fill-opacity=".25"/><circle cx="560" cy="30" r="4" fill="#0969da" fill-opacity=".25"/><circle cx="612" cy="186" r="4" fill="#0969da" fill-opacity=".25"/><circle cx="706" cy="70" r="4" fill="#0969da" fill-opacity=".25"/><circle cx="792" cy="150" r="4" fill="#0969da" fill-opacity=".25"/><circle cx="560" cy="214" r="4" fill="#0969da" fill-opacity=".25"/></g>
 <text class="m" x="32" y="44" font-size="12" fill="#0969da" font-weight="700">FLAGSHIP · RANKED ATLAS</text>
 <text x="32" y="84" font-size="32" fill="#1f2328" font-weight="800">MagnusGeo</text>
-<rect x="725" y="31" width="123" height="22" rx="11" fill="#1a7f37" fill-opacity=".12" stroke="#1a7f37" stroke-opacity=".45"/>
-<circle cx="737" cy="42" r="3.5" fill="#1a7f37" class="pulse"/><text class="m" x="746" y="46" font-size="11" fill="#1a7f37">live · 3014 ms</text>
+<rect x="732" y="31" width="116" height="22" rx="11" fill="#1a7f37" fill-opacity=".12" stroke="#1a7f37" stroke-opacity=".45"/>
+<circle cx="744" cy="42" r="3.5" fill="#1a7f37" class="pulse"/><text class="m" x="753" y="46" font-size="11" fill="#1a7f37">live · 149 ms</text>
 <text x="32" y="114" font-size="15" fill="#59636e">An independent atlas of competitive GeoGuessr, including the players the ladder never shows.</text>
 <text x="32" y="176" font-size="34" fill="#1f2328" font-weight="800">1.18M</text><text x="32" y="200" font-size="13" fill="#59636e">players crawled</text>
 <text x="242" y="176" font-size="34" fill="#1f2328" font-weight="800">6.1M</text><text x="242" y="200" font-size="13" fill="#59636e">profile snapshots</text>

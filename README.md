@@ -35,7 +35,6 @@ GeoGuessr's ladder only shows you the top of the pile, so I started crawling the
 </p>
 <p>
   <a href="https://geo.magnusmagi.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-magigeo-dark.svg"><img alt="MagiGeo: GeoGuessr country guide, 140 countries in Turkish and English" src="assets/tile-magigeo-light.svg" width="49%"></picture></a>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-cityshot-dark.svg"><img alt="CityShot: iPhone app that plans photo walks timed to golden and blue hour" src="assets/tile-cityshot-light.svg" width="49%"></picture>
 </p>
 <p>
   <a href="https://github.com/MagnusMagi/Magnus-wire"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-magiwire-dark.svg"><img alt="MagiWire: open-source AI news wire in Turkish, English and Estonian" src="assets/tile-magiwire-light.svg" width="49%"></picture></a>
